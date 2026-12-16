@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c8eee7"/><stop offset=".7" stop-color="#fff8d7"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#def5ee"/><stop offset=".35" stop-color="#def5ee" stop-opacity="0"/></linearGradient>
+<g id="tree"><path fill="#137472" d="M0 0Q-24 4 -8 -49Q0 -77 9 -43Q23 3 0 0"/><path stroke="#154e59" stroke-width="2" d="M0 9V-43l1 28 7-12"/></g>
+<g id="dot"><circle r="11" fill="#fff" opacity=".4"/><circle r="6" fill="#fff"/><circle r="3.5" fill="#008d88"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h600v280H0z"/>
+<circle cx="377" cy="107" r="71" fill="#fffae5" opacity=".48"/><circle cx="377" cy="107" r="53" fill="#ffdb87"/>
+<path fill="white" opacity=".8" d="M150 89q6-15 24-13q12-32 42-8q22-3 28 14l30 7M442 50q7-8 24-9q11-25 36-7q14-1 24 12l26 4"/>
+<path fill="#99d4c1" d="M0 169L177 119 201 125 280 85 361 137 485 78 600 144V280H0"/>
+<path fill="#63b6aa" d="M0 196L175 138 243 151 314 112 439 167 600 93V280H0"/>
+<path fill="#338e87" d="M0 193Q260 117 410 172Q527 119 600 122V280H0"/>
+<g fill="#fae3be"><path d="M245 210V158L300 116L355 158V210M465 210V158L520 116L575 158V210"/></g><path stroke="#215864" stroke-width="9" fill="none" d="M236 160L300 112L360 160M457 160L520 112L585 160"/><g fill="#efab7c"><circle cx="347" cy="132" r="25"/><circle cx="478" cy="132" r="25"/></g><circle cx="412" cy="103" r="30" fill="#a45635"/><path fill="#e79a58" d="M298 220Q298 160 347 160Q394 160 394 220Z"/><path fill="#339594" d="M430 220Q430 160 478 160Q525 160 525 220Z"/><path fill="#194f66" d="M355 220Q355 139 412 139Q469 139 469 220Z"/><path fill="#fff5cb" d="M412 192Q374 159 412 168Q450 159 412 192"/><path fill="#56ac91" d="M0 190Q230 230 600 200V280H0"/><path fill="#147d77" d="M0 200Q400 189 600 271V280H0"/><path fill="#205565" d="M0 267Q392 275 600 219V280H0"/><g stroke="white" stroke-width="1.6" fill="none" opacity=".92"><path d="M112 153L236 116 305 47 374 98 467 72 553 30M236 116L374 98 460 192 553 30M305 47L467 72 460 192 236 116"/></g>
+<use href="#dot" x="236" y="116"/><use href="#dot" x="305" y="47"/><use href="#dot" x="374" y="98"/><use href="#dot" x="467" y="72"/><use href="#dot" x="553" y="30"/><use href="#dot" x="460" y="192"/>
+<path fill="url(#fade)" d="M0 0h600v280H0z"/>
+</svg>
